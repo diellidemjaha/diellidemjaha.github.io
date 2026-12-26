@@ -59,7 +59,7 @@ function setMenu(open) {
 
   menu.setAttribute(
     'aria-label',
-    open ? 'Close navigation' : 'Open navigation'
+    open ? (menu.dataset.closeLabel || 'Close navigation') : (menu.dataset.openLabel || 'Open navigation')
   );
 
   nav.classList.toggle('open', open);
@@ -101,48 +101,97 @@ window.matchMedia('(min-width: 1101px)')
 
 
 // ==========================================
-// GTRANSLATE - MOBILE MENU AUTO CLOSE
+// GTRANSLATE + STABLE, LOCALIZED HEADER
 // ==========================================
 
 const mobileNavigation = window.matchMedia('(max-width: 1100px)');
-let translationMenuTimeout;
+
+// Keep navigation labels human-translated and independent of the
+// translation engine, which may otherwise restructure adjacent anchors.
+const headerLabels = {
+  en: { about: 'About', work: 'Work', services: 'Services', stack: 'Tech stack', contact: 'Contact', resume: 'View résumé', navigation: 'Main navigation', language: 'Language', open: 'Open navigation', close: 'Close navigation' },
+  sq: { about: 'Rreth meje', work: 'Projektet', services: 'Shërbimet', stack: 'Teknologjitë', contact: 'Kontakti', resume: 'Shiko CV-në', navigation: 'Navigimi kryesor', language: 'Gjuha', open: 'Hap menynë', close: 'Mbyll menynë' },
+  de: { about: 'Über mich', work: 'Projekte', services: 'Leistungen', stack: 'Technologien', contact: 'Kontakt', resume: 'Lebenslauf', navigation: 'Hauptnavigation', language: 'Sprache', open: 'Menü öffnen', close: 'Menü schließen' },
+  fr: { about: 'À propos', work: 'Projets', services: 'Services', stack: 'Technologies', contact: 'Contact', resume: 'Voir le CV', navigation: 'Navigation principale', language: 'Langue', open: 'Ouvrir le menu', close: 'Fermer le menu' },
+  it: { about: 'Chi sono', work: 'Progetti', services: 'Servizi', stack: 'Tecnologie', contact: 'Contatti', resume: 'Vedi CV', navigation: 'Navigazione principale', language: 'Lingua', open: 'Apri menu', close: 'Chiudi menu' },
+  es: { about: 'Sobre mí', work: 'Proyectos', services: 'Servicios', stack: 'Tecnologías', contact: 'Contacto', resume: 'Ver CV', navigation: 'Navegación principal', language: 'Idioma', open: 'Abrir menú', close: 'Cerrar menú' }
+};
+
+function supportedLanguage(value) {
+  const code = String(value || '').split('|').pop().toLowerCase();
+  const shortCode = code.split('-')[0];
+
+  return headerLabels[code] ? code : (headerLabels[shortCode] ? shortCode : 'en');
+}
+
+function readHeaderLanguage() {
+  try {
+    const stored = JSON.parse(localStorage.getItem('__GT_TRANSLATE_LANGS') || 'null');
+
+    if (stored && stored.tgtLang) {
+      return supportedLanguage(stored.tgtLang);
+    }
+  } catch {}
+
+  return supportedLanguage(root.lang);
+}
+
+let currentHeaderLanguage = readHeaderLanguage();
+
+function localizeHeader(language) {
+  currentHeaderLanguage = supportedLanguage(language);
+  const labels = headerLabels[currentHeaderLanguage];
+
+  document.querySelectorAll('.site-header [data-nav-label]').forEach(link => {
+    const label = labels[link.dataset.navLabel];
+
+    if (label && link.textContent !== label) {
+      link.textContent = label;
+    }
+  });
+
+  nav.setAttribute('aria-label', labels.navigation);
+  nav.querySelector('.gtranslate_wrapper')?.setAttribute('aria-label', labels.language);
+  menu.dataset.openLabel = labels.open;
+  menu.dataset.closeLabel = labels.close;
+  menu.setAttribute('aria-label', menu.getAttribute('aria-expanded') === 'true' ? labels.close : labels.open);
+}
 
 function closeMenuAfterTranslation() {
-  if (
-    mobileNavigation.matches &&
-    menu.getAttribute('aria-expanded') === 'true'
-  ) {
-    clearTimeout(translationMenuTimeout);
-
-    translationMenuTimeout = setTimeout(() => {
-      setMenu(false);
-    }, 150);
+  if (mobileNavigation.matches && menu.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
   }
 }
 
-function handleLanguageChange(event) {
+localizeHeader(currentHeaderLanguage);
+
+// The actual GTranslate widget emits "change" from its .gt_selector
+// with values such as "en|sq". Capture the event even if a widget
+// listener stops it from bubbling. No need to replace its handler.
+document.addEventListener('change', event => {
   const target = event.target;
 
-  if (!(target instanceof Element)) return;
+  if (!(target instanceof HTMLSelectElement) ||
+      !target.matches('.site-header .gtranslate_wrapper .gt_selector') ||
+      !target.value) return;
 
-  if (
-    target.matches('.gt_selector') ||
-    target.closest('.gtranslate_wrapper')
-  ) {
+  localizeHeader(target.value);
+
+  // Let GTranslate process the same event before collapsing the menu.
+  window.setTimeout(closeMenuAfterTranslation, 0);
+}, true);
+
+// Also synchronize if translation is restored or changed by the widget.
+const languageObserver = new MutationObserver(() => {
+  const language = supportedLanguage(root.lang);
+
+  if (language !== currentHeaderLanguage) {
+    localizeHeader(language);
     closeMenuAfterTranslation();
   }
-}
-
-// Listen for dynamically generated dropdown events
-document.addEventListener('change', handleLanguageChange, true);
-document.addEventListener('input', handleLanguageChange, true);
-
-// Fallback: detect document language changes
-const languageObserver = new MutationObserver(() => {
-  closeMenuAfterTranslation();
 });
 
-languageObserver.observe(document.documentElement, {
+languageObserver.observe(root, {
   attributes: true,
   attributeFilter: ['lang']
 });
