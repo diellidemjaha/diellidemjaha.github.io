@@ -27,7 +27,7 @@ menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') 
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { setMenu(false); menu.focus(); } });
 document.addEventListener('click', e => { if (menu.getAttribute('aria-expanded') === 'true' && !e.target.closest('.site-header')) setMenu(false); });
-window.matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+window.matchMedia('(min-width: 1101px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
 const navLinks = [...nav.querySelectorAll('a')];
 if ('IntersectionObserver' in window) {
@@ -95,5 +95,15 @@ copyButton.addEventListener('click', async () => {
   }
   clearTimeout(copyTimeout);
   copyTimeout = setTimeout(() => copyStatus.textContent = '', 3500);
+
+  const languageSwitcher = document.querySelector('.gtranslate_wrapper');
+
+if (languageSwitcher) {
+    languageSwitcher.addEventListener('change', (event) => {
+        if (event.target.matches('select')) {
+            setMenu(false);
+        }
+    });
+}
 });
 document.getElementById('year').textContent = new Date().getFullYear();
