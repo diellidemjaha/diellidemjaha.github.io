@@ -1,493 +1,166 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html lang="en">
 <head>
-
-    <!--- basic page needs
-    ================================================== -->
-    <meta charset="utf-8">
-    <title>Dielli Demjaha Personal Website</title>
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <!-- mobile specific metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/vendor.css">
-    <link rel="stylesheet" href="css/main.css">
-
-    <!-- script
-    ================================================== -->
-    <script src="js/modernizr.js"></script>
-
-    <!-- favicons
-    ================================================== -->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ3W2J20LE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PJ3W2J20LE');
-</script>
-
-<meta property="og:title" content="Dielli Demjaha Personal Website"/>
-<meta property="og:image" content="images/diellidemjaha-thumbnail2.jpg" />
-<meta property="og:description" content="Full stack web app services"/>
-<meta property="og:url" content="https://www.diellidemjaha.com/"/>
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="627"/>
-<meta property="og:type" content="website"/> 
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dielli Demjaha — Software Engineer &amp; Technical Team Lead</title>
+  <meta name="description" content="Dielli Demjaha — software engineer, technical team lead, UI/UX designer and instructor based in Prishtina, Kosovo. Full-stack development, design and digital experiences.">
+  <meta name="theme-color" content="#f5f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dielli Demjaha — Software Engineer &amp; Technical Team Lead">
+  <meta property="og:description" content="Building thoughtful digital products, scalable systems and beautiful experiences.">
+  <meta property="og:url" content="https://diellidemjaha.github.io/">
+  <meta property="og:image" content="https://diellidemjaha.github.io/assets/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://diellidemjaha.github.io/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
-
-
-<body id="top">
-    
-    <!-- preloader
-    ================================================== -->
-    <div id="preloader">
-        <div id="loader" class="dots-jump">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Dielli Demjaha home"><span class="brand-mark">dd<span>.</span></span><span class="brand-name">Dielli<br>Demjaha</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#stack">Tech stack</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme"><span aria-hidden="true" class="theme-symbol">◐</span></button>
+        <a class="button button-small button-outline" href="https://drive.google.com/file/d/1FDzElGz5yUlXzS9tHvwmjqy2moPf7FwS/view?usp=sharing" target="_blank" rel="noopener noreferrer">View résumé</a>
+      </div>
     </div>
+  </header>
 
-    <!-- header
-    ================================================== -->
-    <header class="s-header">
-
-        <div class="header-logo">
-            <a class="site-logo" href="index.html">
-                <img src="images/logo.png" alt="Homepage">
-            </a> 
-        </div> <!-- end header-logo -->
-
-        <nav class="header-nav">
-
-            <a href="#0" class="header-nav__close" title="close"><span>Close</span></a>
-
-            <h3>Navigate to</h3>
-
-            <div class="header-nav__content">
-                
-                <ul class="header-nav__list">
-                    <li><a class="smoothscroll"  href="#home" title="home">Home</a></li>
-                    <li><a class="smoothscroll"  href="#about" title="about">About</a></li>
-                    <li><a class="smoothscroll"  href="#services" title="services">Services</a></li>
-                    <li><a class="smoothscroll"  href="#contact" title="contact">Contact</a></li>
-                    <br><br> <li><a href="https://drive.google.com/file/d/1FDzElGz5yUlXzS9tHvwmjqy2moPf7FwS/view?usp=sharing"  target="_blank">CV/Resume</a></li>
-                     <li><a href="https://drive.google.com/file/d/1_8OmIDdzRmusWs3fMz6aEgxq5QpUhfCl/view?usp=sharing"  target="_blank">Creative Portfolio</a></li>
-                     <li><a href="https://drive.google.com/file/d/1-Rqiy6hBERByMAdIF89VeXfXKOaV6thc/view?usp=sharing"  target="_blank">Brand book example</a></li>
-                </ul>
-    
-                
-    
-                <ul class="header-nav__social">
-                     <li>
-                <a href="https://github.com/diellidemjaha"><i class="fab fa-github"></i></a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/dielli-demjaha/"><i class="fab fa-linkedin-in"></i></a>
-            </li>
-                    <li>
-                        <a href="https://www.facebook.com/diellidemjaha/"><i class="fab fa-facebook"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://www.twitter.com/diellidemjaha/"><i class="fab fa-twitter"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/dillydemjaha/"><i class="fab fa-instagram"></i></a>
-                    </li>
-                </ul>
-
-            </div> <!-- end header-nav__content -->
-
-        </nav> <!-- end header-nav -->
-
-        <a class="header-menu-toggle" href="#0">
-            <span class="header-menu-icon"></span>
-        </a>
-
-    </header> <!-- end s-header -->
-
-
-    <!-- home
-    ================================================== -->
-    <section id="home" class="s-home page-hero target-section" data-parallax="scroll" data-image-src="images/hero-bg.jpg" data-natural-width=3000 data-natural-height=2000 data-position-y=center>
-
-        <div class="grid-overlay">
-            <div></div>
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="accent-line"></span> SOFTWARE ENGINEER · TEAM LEAD · DESIGNER</p>
+          <h1>Building digital<br class="desktop-break"> experiences <span class="highlight">that<br class="desktop-break"> make sense.</span></h1>
+          <p class="intro">I'm <strong>Dielli Demjaha.</strong> I turn complex ideas into intuitive, scalable web products — bringing engineering, design and people together.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work</a>
+            <a class="button button-outline" href="#contact">Let's talk</a>
+          </div>
+          <div class="profile-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/diellidemjaha">GitHub</a><span></span><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/dielli-demjaha/">LinkedIn</a><span></span><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1_8OmIDdzRmusWs3fMz6aEgxq5QpUhfCl/view?usp=sharing">Creative portfolio</a></div>
         </div>
+        <figure class="portrait-card">
+          <div class="portrait-image"><img src="assets/avatar.jpg" width="460" height="460" alt="Dielli Demjaha, software engineer" fetchpriority="high"><div class="portrait-decoration" aria-hidden="true"></div></div>
+          <figcaption><div><strong>Dielli Demjaha</strong><span>Prishtina, Kosovo</span></div><span class="portrait-initials" aria-hidden="true">DD.</span></figcaption>
+        </figure>
+      </div>
+      <div class="hero-facts">
+        <div><strong>5+ years</strong><span>Building web experiences</span></div>
+        <div><strong>Full-stack</strong><span>From architecture to deployment</span></div>
+        <div><strong>Team leadership</strong><span>Mentoring &amp; project delivery</span></div>
+        <div><strong>UI/UX</strong><span>Human-centered by design</span></div>
+      </div>
+    </section>
 
-        <div class="home-content">
-
-            <div class="row home-content__main">
-
-                <h2>
-                Software Engineer & UI/UX designer Dielli Demjaha
-                </h2>
-
-                <h5>
-                Building websites and beautiful experiences
-                </h5>
-
-                <div class="home-content__button">
-                    <a href="#about" class="smoothscroll btn btn--primary btn--large">
-                        More About Me
-                    </a>
-                    <a href="#contact" class="smoothscroll btn btn--large">
-                        Let's Talk
-                    </a>
-                </div>
-
-            </div> <!-- end home-content__main -->
-
-            <div class="home-content__scroll">
-                <a href="#about" class="scroll-link smoothscroll">
-                    Scroll
-                </a>
-            </div>
-
-        </div> <!-- end home-content -->
-
-        <ul class="home-social">
-            
-            <li>
-                <a href="https://github.com/diellidemjaha"><i class="fab fa-github"></i><span>Github</span></a>
-            </li>
-             <li>
-                <a href="https://drive.google.com/file/d/1FDzElGz5yUlXzS9tHvwmjqy2moPf7FwS/view?usp=sharing"><i class="fas fa-file-alt" style="color: #ffffff;"></i><span>CV/Resume</span>
-            </li>
-             <li>
-                <a href="https://www.linkedin.com/in/dielli-demjaha/"><i class="fab fa-linkedin-in"></i><span>Linkedin</span></a>
-            </li>
-            <li>
-                <a href="https://www.facebook.com/diellidemjaha/"><i class="fab fa-facebook-f" aria-hidden="true"></i><span>Facebook</span></a>
-            </li>
-            <li>
-                <a href="https://www.twitter.com/diellidemjaha/"><i class="fab fa-twitter" aria-hidden="true"></i><span>Twiiter</span></a>
-            </li>
-            <li>
-                <a href="https://www.instagram.com/dillydemjaha/"><i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span></a>
-            </li>
-        </ul> <!-- end home-social -->
-
-    </section> <!-- end s-home -->
-
-
-    <!-- about
-    ================================================== -->
-    <section id="about" class="s-about target-section">
-
-        <div class="row section-header bit-narrow" data-aos="fade-up">
-            <div class="col-full">
-                <h3 class="subhead">Who am I</h3>
-                <h1 class="display-1">
-               I am Dielli Demjaha, a Software Engineer and UI/UX designer. I design thoughtful digital experiences
-                and beautiful aesthetic web-apps.
-                </h1>
-            </div>
-        </div> <!-- end section-header -->
-
-        <div class="row bit-narrow" data-aos="fade-up">
-            <div class="col-full">
-                <p class="lead"> I'm thrilled to introduce myself and provide you with a glimpse into my professional journey. With a passion for technology and a dedication to innovation, I have proudly served as a Software Engineer and UI/UX designer for the past five years.
-
-My experience has allowed me to explore a diverse range of platforms and frameworks, equipping me with a robust skill set that spans both front-end and back-end technologies. 
-                    <br><br> As a Software Engineer and UI/UX designer, I have had the privilege of working on a variety of projects, each presenting unique challenges and opportunities for growth. Whether it's crafting elegant user interfaces to enhance user experiences or developing robust server-side solutions to tackle complex problems, I take pride in my ability to bridge the gap between concept and execution.
-                    <br><br>Branding and UI/UX design is a field within which I get to indulge my desire to develop beautiful and engaging experiences with users that are also easy to use. My approach in any project concentrates on a proper research of the end user and their behavior patterns to avoid needless clicks during the process. When developing a logo, showing the wireframes, or even creating a mock-up, I do not abandon the principle of good design which suggests harmony between the aesthetics and user engagement. An artistic vision, combined with the target-focused perspective, allows me to successfully immerse brands into new engaging and creative solutions.
-<br><br>In addition to my technical background, I hold a Master's degree in Leadership and Service Design from Finland's beautiful city of Turku. This academic journey has not only enriched my problem-solving abilities but also instilled in me a holistic approach to project management and service-oriented design. I'm also excited about my future aspirations, which include attending bootcamps to further refine my skills and obtaining certification as an AWS Cloud Practitioner. These endeavors are a testament to my commitment to staying at the forefront of the ever-evolving tech landscape.</p>
-            </div>
-        </div> <!-- end about-desc -->
-
-        <div class="row section-header bit-narrow" data-aos="fade-up">
-            <div class="col-full">
-                <h3 class="subhead">How it goes</h3>
-                <h1 class="display-1">
-               The development phases explained simply
-                </h1>
-            </div>
-                
-            <div class="about-process process block-1-2 block-tab-full">
-
-                <div class="col-block item-process" data-aos="fade-up">
-
-<!--                 <div class="row section-header bit-narrow" data-aos="fade-up"> -->
-                    
-                    <div class="item-process__text">
-                        <h4 class="item-title">Software Architecture</h4>
-                        <p>
-                       In the initial phase of software development, I focus on defining the system's high-level structure, selecting appropriate architectural patterns, and creating design specifications. They emphasize the allocation of responsibilities to architectural components, ensuring modularity, scalability, and adherence to architectural principles like SOLID. The architectural blueprint serves as the foundation for the subsequent development stages.                        
-                        </p>
-                    </div>
-                </div>
-                <div class="col-block item-process" data-aos="fade-up">
-                    <div class="item-process__text">
-                        <h4 class="item-title">Code</h4>
-                        <p>
-                       In the coding phase, a software engineer or developer transform architectural designs into executable code. They follow coding standards, utilize design patterns, and maintain code quality through practices like code reviews. The emphasis here is on writing clean, maintainable, and efficient code that aligns with the established architectural guidelines.                        
-                        </p>
-                    </div>
-                </div>
-                <div class="col-block item-process" data-aos="fade-up">
-                    <div class="item-process__text">
-                        <h4 class="item-title">Build and Test</h4>
-                        <p>
-                       The build and test phase involves compiling the source code into executable binaries and running various types of tests, including unit tests, integration tests, and regression tests. Continuous Integration (CI) and Continuous Deployment (CD) pipelines automate this process, ensuring that code changes are thoroughly tested and validated before integration into the main codebase.
-                        </p>
-                    </div>
-                </div>
-                <div class="col-block item-process" data-aos="fade-up">
-                    <div class="item-process__text">
-                        <h4 class="item-title">Launch and Deployment</h4>
-                        <p>
-                        Upon successful testing, the software moves to the launch and deployment phase. Here, deployment scripts and orchestration tools are used to deploy the application to production environments. This phase requires careful coordination to ensure a seamless transition from development to production, often involving techniques like blue-green deployments or canary releases to minimize downtime and risk.
-                        </p>
-                    </div>
-                </div>
-
-            </div> <!-- end process -->
-
-        </div> <!-- end row -->
-
-    </section> <!-- end s-about -->
-
-
-    <!-- services
-    ================================================== -->
-    <section id='services' class="s-services target-section darker">
-
-        <div class="row section-header bit-narrow" data-aos="fade-up">
-            <div class="col-full">
-                <h3 class="subhead">What I do</h3>
-                <h1 class="display-1">
-                The services are designed to help 
-                your business stand out and turn your ideas into digital realities.
-                </h1>
-            </div>
-        </div> <!-- end section-header -->
-
-        <div class="row bit-narrow services block-1-2 block-tab-full">
-
-            <div class="col-block item-service" data-aos="fade-up">
-                <div class="item-service__icon">
-                    <i class="icon-star"></i>
-                </div>
-                <div class="item-service__text">
-                    <h3 class="item-title">Wordpress Website Developing</h3>
-                    <p>My WordPress Website Development service is tailored to businesses and individuals seeking a robust online presence. I specialize in creating dynamic, responsive, and visually appealing websites using the WordPress platform. I am proficient in customizing themes, plugins, and widgets to meet your unique needs. From elegant blogs to sophisticated e-commerce sites, I will transform your vision into a user-friendly and SEO-optimized website that engages your audience.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-block item-service" data-aos="fade-up">
-                <div class="item-service__icon">
-                    <i class="icon-pie-chart"></i>
-                </div>  
-                <div class="item-service__text">
-                    <h3 class="item-title">Back-end Developing</h3>
-                    <p>My Back-end Development service, powered by PHP, Laravel or NodeJS, forms the backbone of your software solution. I focus on crafting the server-side logic and databases that power your applications. I specialize in designing efficient APIs, databases, and server architectures to ensure seamless communication between the user interface and the data storage. I always prioritize security, scalability, and performance, guaranteeing that your application functions reliably and efficiently.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-block item-service" data-aos="fade-up">
-                <div class="item-service__icon">
-                    <i class="icon-cube"></i>
-                </div>
-                <div class="item-service__text">
-                    <h3 class="item-title">Front-end Developing</h3>
-                    <p>With my Front-end Development service, I bring your user interface to life. I create immersive and interactive web and mobile interfaces that captivate users. For front-end developing I am skilled in HTML, CSS, JavaScript, where I primarily work with React and use Bootstrap framework or Tailwind CSS, ensuring responsive designs that work seamlessly across devices. I provide an exceptional user experience and boost your brand's credibility.
-                    </p>
-                </div>
-            </div>
-    
-            <div class="col-block item-service" data-aos="fade-up">
-                <div class="item-service__icon"><i class="icon-lego-block"></i></div>
-                <div class="item-service__text">
-                    <h3 class="item-title">FullStack Developing</h3>
-                    <p>My Fullstack Development service combines the best of both worlds - front-end and back-end expertise. I offer end-to-end development solutions, from conceptualizing and designing user interfaces to building the server-side architecture and databases that power your application. As a fullstack developer I am proficient in Laravel and React as SaaS (Software as a Service), also in Next.js (React framework) ensuring a cohesive and comprehensive approach to your project. Whether you're launching a startup or enhancing an existing system, my fullstack development expertise is your key to success.
-                    </p>
-                </div>
-            </div>
-
-        </div> <!-- end services -->
-
-    </section> <!-- end s-services -->
-
-
-    <!-- clients
-    ================================================== -->
-    <section id="technologies" class="s-clients target-section darker">
-
-        <div class="grid-overlay">
-            <div></div>
+    <section id="about" class="section container">
+      <div class="section-label"><span class="accent-line"></span> ABOUT ME</div>
+      <div class="about-layout">
+        <h2>Engineering with<br> a designer's <span class="highlight">mindset.</span></h2>
+        <div class="about-copy">
+          <p class="lead">I'm a self-taught web developer, software engineer and UI/UX designer with over five years of experience across front-end, back-end and product development.</p>
+          <p>I lead developers, manage technical tasks and help teams deliver maintainable software. My approach is grounded in understanding the people who will use a product, then building clean, modular systems that meet their needs.</p>
+          <p>My background in leadership and service design brings a human-centered perspective to my engineering work. Alongside development, I teach web development and DevOps, helping new developers build practical skills and confidence.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1FDzElGz5yUlXzS9tHvwmjqy2moPf7FwS/view?usp=sharing" target="_blank" rel="noopener noreferrer">Read my full CV</a>
         </div>
+      </div>
+      <div class="education-grid">
+        <article><span class="small-label">EDUCATION</span><h3>Leadership &amp; Service Design</h3><p>Master's degree · Turku, Finland</p></article>
+        <article><span class="small-label">EDUCATION</span><h3>Computer Science</h3><p>Second master's studies</p></article>
+        <article><span class="small-label">TEACHING</span><h3>Scantech Academy</h3><p>Full-stack development &amp; DevOps instructor</p></article>
+      </div>
+    </section>
 
-        <div class="row section-header text-center narrow" data-aos="fade-up">
-            <div class="col-full">
-                <h3 class="subhead">What I use</h3>
-                <h1 class="display-1">from the Technologies and Frameworks</h1>
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-label"><span class="accent-line"></span> SELECTED WORK</div><h2>From ideas to <span class="highlight">impact.</span></h2></div><p>A selection of software, web development and digital design work across different industries.</p></div>
+        <article class="featured-project">
+          <div class="featured-copy">
+            <span class="project-type">B2B E-COMMERCE ENGINEERING</span>
+            <h3>TRIOG</h3>
+            <p class="project-lead">Modern B2B e-commerce platform for the plastics industry.</p>
+            <p>Development of a headless e-commerce platform for Triog L.L.C., Florida, USA, combining MedusaJS 2.0 with Next.js 14. My contributions focused on storefront development, interactive product displays, API integration and digital user experiences.</p>
+            <ul class="tags"><li>MedusaJS</li><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Redis</li><li>Railway</li></ul>
+            <button type="button" class="text-link project-detail" data-project="triog">Explore project details</button>
+          </div>
+          <div class="architecture-graphic" aria-label="TRIOG architecture overview">
+            <div class="graphic-top"><span class="graphic-logo">triog<span>.</span></span><span>B2B E-COMMERCE PLATFORM</span></div>
+            <div class="diagram">
+              <div class="diagram-row diagram-top"><span>Next.js Storefront</span><span>B2B Customers</span><span>Admin</span></div>
+              <div class="diagram-line"></div>
+              <div class="diagram-core"><span class="core-dot"></span> Commerce API <small>MedusaJS 2.0</small></div>
+              <div class="diagram-line"></div>
+              <div class="diagram-row diagram-bottom"><span>PostgreSQL</span><span>Redis</span><span>Product Catalog</span></div>
             </div>
-        </div> <!-- end section-header -->
-
-        <div class="row clients-wrap" data-aos="fade-up">
-            <div class="col-twelve">
-                <ul class="clients">
-                    <li><a href="#0">AdobeXD</a></li>
-                    <li><a href="#0">Figma</a></li>
-                    <li><a href="#0">HTML</a></li>
-                    <li><a href="#0">CSS</a></li>
-                    <li><a href="#0">Bootstrap</a></li>
-                    <li><a href="#0">JavaScript</a></li>
-                    <li><a href="#0">WordPress</a></li>
-                    <li><a href="#0">Tailwind CSS</a></li>
-                    <li><a href="#0">MySQL</a></li>
-                    <li><a href="#0">MongoDB</a></li>
-                    <li><a href="#0">PostgreSQL</a></li>
-                    <li><a href="#0">PHP</a></li>
-                    <li><a href="#0">Laravel</a></li>
-                    <li><a href="#0">NodeJS</a></li>
-                    <li><a href="#0">React</a></li>
-                    <li><a href="#0">Next</a></li>
-                    <li><a href="#0">API Rest</a></li>
-                    <li><a href="#0">GraphQL</a></li>
-                    <li><a href="#0">Lighthouse</a></li>
-                    <li><a href="#0">Apollo</a></li>
-                    <li><a href="#0">WebSockets</a></li>
-                    <li><a href="#0">React Native</a></li>
-                </ul>
-            </div>
+            <div class="graphic-footer"><span>Headless Commerce</span><span>Railway Cloud</span></div>
+          </div>
+        </article>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-visual project-visual-petriti"><span class="project-monogram">PC<span>.</span></span><p>Petriti<br>Construction</p></div><div class="project-body"><span class="project-type">WORDPRESS · DIGITAL PRESENCE</span><h3>Petriti Construction</h3><p>Responsive company website, service and project showcases, content management and digital marketing.</p><ul class="tags"><li>WordPress</li><li>PHP</li><li>UI/UX</li></ul><a class="text-link" href="https://petriti-ks.com/" target="_blank" rel="noopener noreferrer">Visit website</a></div></article>
+          <article class="project-card"><div class="project-visual project-visual-dt"><span class="project-monogram">DT<span>.</span></span><p>DTMining</p></div><div class="project-body"><span class="project-type">WEB · BRANDING</span><h3>DTMining</h3><p>Website development, media galleries, video archives, visual identity and consistent brand communication.</p><ul class="tags"><li>WordPress</li><li>Branding</li><li>Marketing</li></ul><button class="text-link project-detail" type="button" data-project="dtmining">Explore project details</button></div></article>
+          <article class="project-card"><div class="project-visual project-visual-akil"><span class="project-monogram">A<span>.</span></span><p>Akil Art</p></div><div class="project-body"><span class="project-type">WEB · ART &amp; CULTURE</span><h3>Akil Art</h3><p>Digital presence for an artist, with portfolio presentation, mobile improvements, exhibition news and content.</p><ul class="tags"><li>WordPress</li><li>Design</li><li>Content</li></ul><a class="text-link" href="https://akilart.com/" target="_blank" rel="noopener noreferrer">Visit website</a></div></article>
         </div>
+        <div class="portfolio-strip"><div><span class="small-label">MORE CREATIVE WORK</span><h3>Design beyond code.</h3><p>Explore my visual design portfolio and a complete brand identity example.</p></div><div class="portfolio-actions"><a class="button button-outline" href="https://drive.google.com/file/d/1_8OmIDdzRmusWs3fMz6aEgxq5QpUhfCl/view?usp=sharing" target="_blank" rel="noopener noreferrer">Creative portfolio (PDF)</a><a class="button button-outline" href="https://drive.google.com/file/d/1-Rqiy6hBERByMAdIF89VeXfXKOaV6thc/view?usp=sharing" target="_blank" rel="noopener noreferrer">Brand book (PDF)</a></div></div>
+      </div>
+    </section>
 
-    </section> <!-- end s-clients -->
+    <section id="services" class="section container">
+      <div class="section-heading"><div><div class="section-label"><span class="accent-line"></span> WHAT I DO</div><h2>How I can <span class="highlight">help.</span></h2></div><p>End-to-end digital development, with the flexibility to contribute where your project needs it most.</p></div>
+      <div class="services-grid">
+        <article class="service"><span class="service-icon" aria-hidden="true">&lt;/&gt;</span><h3>Full-stack development</h3><p>End-to-end web applications and SaaS products built with modular architectures, modern frameworks and maintainable code.</p><span class="service-stack">React · Next.js · Laravel · Node.js</span></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">[ ]</span><h3>Front-end development</h3><p>Responsive, accessible interfaces that bring design to life with thoughtful interaction, performance and clarity.</p><span class="service-stack">HTML · CSS · JavaScript · React</span></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">{ }</span><h3>Back-end development</h3><p>Reliable APIs, databases and business logic designed around performance, security and scalability.</p><span class="service-stack">PHP · Laravel · Node.js · Databases</span></article>
+        <article class="service"><span class="service-icon wordpress-icon" aria-hidden="true">W</span><h3>WordPress development</h3><p>Custom themes, responsive company sites, e-commerce and content management tailored to real business needs.</p><span class="service-stack">WordPress · PHP · SEO</span></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">◫</span><h3>UI/UX &amp; branding</h3><p>User research, wireframes, prototypes and visual identities that balance usability, aesthetics and purpose.</p><span class="service-stack">Figma · Adobe XD · Service design</span></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">⌘</span><h3>Technical leadership</h3><p>Supporting teams with technical planning, task management, architectural decisions, mentoring and delivery.</p><span class="service-stack">Team workflows · Git · CI/CD</span></article>
+      </div>
+    </section>
 
+    <section class="process-section section" id="process">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-label"><span class="accent-line"></span> MY PROCESS</div><h2>Build with <span>intention.</span></h2></div><p>My development approach connects thoughtful planning, quality engineering and a reliable launch.</p></div>
+        <ol class="process-grid">
+          <li><div class="process-dot"></div><h3>Software architecture</h3><p>Define requirements, system boundaries, architecture patterns and SOLID principles before writing code.</p></li>
+          <li><div class="process-dot"></div><h3>Code</h3><p>Implement clean, modular solutions with design patterns, code reviews and readable standards.</p></li>
+          <li><div class="process-dot"></div><h3>Build &amp; test</h3><p>Validate functionality with testing, integration checks and automated CI/CD workflows.</p></li>
+          <li><div class="process-dot"></div><h3>Deploy &amp; launch</h3><p>Release carefully to production and continue improving through feedback, monitoring and maintenance.</p></li>
+        </ol>
+      </div>
+    </section>
 
-    <!-- testimonies
-    ================================================== -->
+    <section id="stack" class="section container">
+      <div class="section-heading"><div><div class="section-label"><span class="accent-line"></span> TECHNOLOGIES &amp; TOOLS</div><h2>My technical <span class="highlight">toolbox.</span></h2></div><p>Languages, frameworks and tools I've worked with — from design to deployment.</p></div>
+      <div class="stack-grid">
+        <article><h3>Front-end</h3><ul class="tech-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>React Native</li><li>Bootstrap</li><li>Tailwind CSS</li></ul></article>
+        <article><h3>Back-end &amp; APIs</h3><ul class="tech-list"><li>PHP</li><li>Laravel</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>GraphQL</li><li>Apollo</li><li>WebSockets</li><li>MedusaJS</li><li>MercurJS</li></ul></article>
+        <article><h3>Databases &amp; infrastructure</h3><ul class="tech-list"><li>MySQL</li><li>MongoDB</li><li>PostgreSQL</li><li>SQLite</li><li>Git &amp; GitHub</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li></ul></article>
+        <article><h3>Design &amp; web platforms</h3><ul class="tech-list"><li>Figma</li><li>Adobe XD</li><li>WordPress</li><li>Lighthouse</li><li>Service design</li></ul></article>
+      </div>
+    </section>
 
-    <!-- contact
-    ================================================== -->
-    <section id="contact" class="s-contact target-section">
-
-            <div class="grid-overlay">
-                <div></div>
-            </div>
-
-        <div class="row section-header narrow" data-aos="fade-up">
-            <div class="col-full">
-                <h3 class="subhead">Keep In Touch</h3>
-                <h1 class="display-1">Feel free to contact me for any <br> project idea or collaboration</h1>
-            </div>
-        </div> <!-- end section-header -->
-
-        <div class="row contact-main" data-aos="fade-up">
-            <div class="col-full">
-                <p class="contact-email">
-                    <a href="mailto:diellidemjaha@gmail.com">diellidemjaha@gmail.com</a>
-                </p>
-                <p class="contact-address">
-                Taslixhe, Prishtinë <br>
-                Kosovo, 10000 RKS
-                </p>
-                <p class="contact-numbers">
-               +383 (0) 43 956-834
-                </p>
-
-                <ul class="contact-social">
-                      <li>
-                <a href="https://github.com/diellidemjaha"><i class="fab fa-github"></i></a>
-            </li>
-                    <li>
-                 <a href="https://drive.google.com/file/d/1FDzElGz5yUlXzS9tHvwmjqy2moPf7FwS/view?usp=sharing"><i class="fas fa-file-alt" style="color: #ffffff;"></i></a>
-                    </li>
-             <li>
-                <a href="https://www.linkedin.com/in/dielli-demjaha/"><i class="fab fa-linkedin-in"></i></a>
-            </li>
-                    <li>
-                        <a href="https://www.facebook.com/diellidemjaha/"><i class="fab fa-facebook"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://www.twitter.com/diellidemjaha/"><i class="fab fa-twitter"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/dillydemjaha/"><i class="fab fa-instagram"></i></a>
-                    </li>
-                </ul>
-            </div>
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="contact-layout">
+          <div><div class="section-label"><span class="accent-line"></span> GET IN TOUCH</div><h2>Let's build<br>something <span>great.</span></h2><p class="contact-intro">Have a project, an interesting idea, or a potential collaboration? I'd love to hear from you.</p><a class="button button-contact" href="mailto:diellidemjaha@gmail.com">Send me an email</a></div>
+          <div class="contact-details">
+            <div><span class="small-label">EMAIL</span><a href="mailto:diellidemjaha@gmail.com">diellidemjaha@gmail.com</a><button class="copy-button" type="button" data-copy="diellidemjaha@gmail.com">Copy email</button><span id="copy-status" class="copy-status" role="status"></span></div>
+            <div><span class="small-label">PHONE</span><a href="tel:+38343956834">+383 (0) 43 956-834</a></div>
+            <div><span class="small-label">LOCATION</span><p>Taslixhe, Prishtinë<br>Kosovo, 10000 RKS</p></div>
+            <div><span class="small-label">SOCIALS</span><div class="social-links">
+            <a href="https://github.com/diellidemjaha" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/dielli-demjaha/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/diellidemjaha/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.twitter.com/diellidemjaha/" target="_blank" rel="noopener noreferrer">X / Twitter</a><a href="https://www.instagram.com/dillydemjaha/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+          </div>
         </div>
+        <footer class="footer"><a class="brand" href="#home" aria-label="Back to home"><span class="brand-mark">dd<span>.</span></span><span>Dielli Demjaha</span></a><p>© <span id="year">2026</span> Dielli Demjaha. All rights reserved.</p><a href="#top" class="back-top">Back to top ↑</a></footer>
+      </div>
+    </section>
+  </main>
 
-    </section> <!-- end s-contact -->
-
-
-    <!-- footer
-    ================================================== -->
-    <footer>
-        <div class="row">
-            <div class="col-full ss-copyright">
-                <span>© Copyright Dielli Demjaha 2024</span> 
-                <span>Design by Dielli Demjaha</span>
-            </div>
-        </div>
-
-        <div class="ss-go-top">
-            <a class="smoothscroll" title="Back to Top" href="#top">Back to Top</a>
-        </div>
-    </footer>
-
-
-    <!-- photoswipe background
-    ================================================== -->
-    <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
-
-        <div class="pswp__bg"></div>
-        <div class="pswp__scroll-wrap">
-
-            <div class="pswp__container">
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-            </div>
-
-            <div class="pswp__ui pswp__ui--hidden">
-                <div class="pswp__top-bar">
-                    <div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
-                    "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
-                    "Zoom in/out"></button>
-                    <div class="pswp__preloader">
-                        <div class="pswp__preloader__icn">
-                            <div class="pswp__preloader__cut">
-                                <div class="pswp__preloader__donut"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                    <div class="pswp__share-tooltip"></div>
-                </div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
-                "Next (arrow right)"></button>
-                <div class="pswp__caption">
-                    <div class="pswp__caption__center"></div>
-                </div>
-            </div>
-
-        </div>
-
-    </div> <!-- end photoSwipe background -->
-    
-    <!-- Java Script
-    ================================================== -->
-    <script src="js/jquery-3.2.1.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
-
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-content"><button class="dialog-close" aria-label="Close project details" type="button">×</button><p class="section-label" id="dialog-type"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Selected contributions</h3><ul id="dialog-contributions"></ul><button class="button button-primary dialog-dismiss" type="button">Close details</button></div></dialog>
 </body>
+</html>
