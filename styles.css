@@ -324,3 +324,331 @@ dialog::backdrop{background:#101710b8;backdrop-filter:blur(5px)}
         overflow-wrap: anywhere;
     }
 }
+
+/* ==================================================
+   PREMIUM VISUAL ENHANCEMENTS
+   CSS-only: existing navigation, HTML and JS preserved.
+   ================================================== */
+
+:root {
+    --hero-glow: rgba(151, 184, 113, 0.18);
+    --elevation-soft: 0 8px 25px rgba(29, 42, 22, 0.07);
+    --elevation-raised: 0 16px 42px rgba(29, 42, 22, 0.13);
+    --portrait-shadow: 0 22px 58px rgba(29, 42, 22, 0.17);
+}
+
+:root[data-theme="dark"] {
+    --hero-glow: rgba(159, 200, 113, 0.13);
+    --elevation-soft: 0 8px 28px rgba(0, 0, 0, 0.18);
+    --elevation-raised: 0 16px 42px rgba(0, 0, 0, 0.30);
+    --portrait-shadow: 0 22px 58px rgba(0, 0, 0, 0.36);
+}
+
+/* Hero: clearer typography and subtle olive lighting */
+
+.hero-main {
+    background: radial-gradient(
+        ellipse at 82% 42%,
+        var(--hero-glow) 0%,
+        transparent 57%
+    );
+}
+
+.hero-copy {
+    min-width: 0;
+}
+
+.hero-copy h1 {
+    font-size: clamp(3.1rem, 4.75vw, 5.25rem);
+    line-height: 1.06;
+    letter-spacing: -0.055em;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+}
+
+.hero-copy h1 .highlight {
+    color: var(--accent);
+}
+
+.hero-copy .intro {
+    max-width: 57ch;
+}
+
+/* Portrait: upright editorial framing, natural color and layered shadow */
+
+.portrait-card {
+    padding: 10px;
+    border-radius: 22px;
+    transform: none;
+    box-shadow: var(--portrait-shadow);
+    transition: box-shadow 280ms ease, transform 280ms ease;
+}
+
+.portrait-image,
+.portrait-decoration {
+    border-radius: 15px;
+}
+
+.portrait-image img {
+    filter: saturate(0.84) contrast(1.025);
+    object-position: center 32%;
+    transition: filter 300ms ease, transform 450ms ease;
+}
+
+.portrait-card figcaption {
+    padding: 15px 9px 8px;
+}
+
+.hero-facts {
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: var(--surface);
+    box-shadow: var(--elevation-soft);
+    padding: 24px;
+}
+
+.hero-facts > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons and focus-friendly interaction */
+
+.button {
+    transition: background-color 200ms ease, border-color 200ms ease,
+        color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+
+.button-primary {
+    box-shadow: 0 4px 12px rgba(76, 106, 42, 0.12);
+}
+
+.button-primary:active,
+.button-outline:active,
+.button-contact:active {
+    transform: translateY(0);
+}
+
+/* Academic background: individual editorial cards */
+
+.education-grid {
+    align-items: stretch;
+    border-top: 0;
+}
+
+.education-grid article,
+.education-grid article + article {
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--elevation-soft);
+    overflow-wrap: anywhere;
+    transition: border-color 200ms ease, box-shadow 220ms ease,
+        transform 220ms ease;
+}
+
+.education-grid article h3 {
+    line-height: 1.3;
+}
+
+/* Selected work: more depth without changing project content */
+
+.featured-project,
+.project-card,
+.portfolio-strip,
+.stack-grid article {
+    box-shadow: var(--elevation-soft);
+    transition: border-color 200ms ease, box-shadow 240ms ease,
+        transform 240ms ease;
+}
+
+.architecture-graphic {
+    background: radial-gradient(
+        ellipse at 80% 18%,
+        rgba(134, 177, 104, 0.20),
+        transparent 50%
+    ), #1d3028;
+}
+
+.project-visual {
+    background-image:
+        radial-gradient(ellipse at 85% 20%, rgba(255, 255, 255, 0.13), transparent 62%),
+        linear-gradient(150deg, transparent 35%, rgba(0, 0, 0, 0.20));
+}
+
+.project-monogram {
+    transition: transform 250ms ease;
+}
+
+/* Technology chips */
+
+.tech-list li {
+    border-radius: 7px;
+    transition: border-color 180ms ease, background-color 180ms ease,
+        color 180ms ease;
+}
+
+.service-icon {
+    background: var(--surface);
+    transition: background-color 220ms ease, border-color 220ms ease,
+        color 220ms ease;
+}
+
+/* Desktop-only navigation decoration: no mobile layout change */
+
+@media (min-width: 1101px) {
+    .site-header .navigation > a {
+        position: relative;
+    }
+
+    .site-header .navigation > a::after {
+        content: "";
+        position: absolute;
+        bottom: -6px;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: var(--accent);
+        border-radius: 999px;
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform 200ms ease;
+        pointer-events: none;
+    }
+
+    .site-header .navigation > a:hover::after,
+    .site-header .navigation > a:focus-visible::after,
+    .site-header .navigation > a[aria-current="location"]::after {
+        transform: scaleX(1);
+    }
+}
+
+/* Hover polish only on devices that support a real hover state */
+
+@media (hover: hover) and (pointer: fine) {
+    .portrait-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--elevation-raised);
+    }
+
+    .portrait-card:hover img {
+        filter: saturate(1) contrast(1.025);
+        transform: scale(1.025);
+    }
+
+    .education-grid article:hover,
+    .project-card:hover,
+    .stack-grid article:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+        box-shadow: var(--elevation-raised);
+    }
+
+    .featured-project:hover,
+    .portfolio-strip:hover {
+        border-color: var(--accent);
+        box-shadow: var(--elevation-raised);
+    }
+
+    .project-card:hover .project-monogram {
+        transform: translateY(-3px);
+    }
+
+    .service:hover .service-icon {
+        background: var(--accent-bg);
+        border-color: var(--accent-bg);
+        color: var(--accent-strong);
+    }
+
+    .tech-list li:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+    }
+
+    .button-primary:hover,
+    .button-contact:hover {
+        box-shadow: 0 7px 20px rgba(76, 106, 42, 0.19);
+    }
+}
+
+/* Keep the longer headline readable across the existing breakpoints */
+
+@media (max-width: 1100px) {
+    .hero-copy h1 {
+        font-size: clamp(2.85rem, 5.15vw, 4.7rem);
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-copy h1 {
+        font-size: clamp(2.5rem, 5.2vw, 4rem);
+    }
+
+    .hero-facts {
+        padding: 20px;
+    }
+
+    .education-grid article,
+    .education-grid article + article {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 660px) {
+    .hero-main {
+        background: radial-gradient(
+            ellipse at 70% 75%,
+            var(--hero-glow) 0%,
+            transparent 58%
+        );
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.35rem, 8.9vw, 3.8rem);
+        line-height: 1.08;
+        text-wrap: pretty;
+    }
+
+    .portrait-card {
+        transform: none;
+        padding: 9px;
+    }
+
+    .portrait-image {
+        aspect-ratio: 1 / 1;
+    }
+
+    .hero-facts {
+        padding: 16px;
+    }
+
+    .education-grid {
+        gap: 12px;
+    }
+
+    .education-grid article,
+    .education-grid article + article {
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--accent);
+    }
+}
+
+/* Respect system preferences and avoid hover-dependent content. */
+
+@media (prefers-reduced-motion: reduce) {
+    .portrait-card,
+    .portrait-image img,
+    .education-grid article,
+    .project-card,
+    .project-monogram,
+    .stack-grid article,
+    .button {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
